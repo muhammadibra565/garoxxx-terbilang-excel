@@ -1,4 +1,4 @@
-# Add-in Terbilang Excel
+# Simpel donwload Add-in Terbilang Excel
 
 | Rumus | Hasil |
 |---|---|
