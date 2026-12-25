@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibra Terbilang Excel: Add-in Gratis untuk Kuitansi dan Faktur</title>
+<meta name="description" content="Ibra Terbilang Excel, add-in gratis untuk mengubah angka menjadi terbilang Rupiah dengan rumus =TERBILANG().">
+<style>
+  body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#f3f7f4;color:#1f2a24;line-height:1.6}
+  header{background:#1d6f42;color:#fff;text-align:center;padding:48px 16px}
+  main{max-width:720px;margin:auto;padding:16px}
+  section{background:#fff;border-radius:12px;padding:8px 20px;margin:16px 0;box-shadow:0 2px 8px #0001}
+  .tombol{display:inline-block;background:#fff;color:#1d6f42;padding:12px 24px;border-radius:8px;font-weight:bold;text-decoration:none}
+  table{width:100%;border-collapse:collapse;margin-bottom:12px}
+  td,th{border:1px solid #d5e2da;padding:8px;text-align:left}
+  code{background:#eaf3ee;padding:2px 6px;border-radius:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Ibra Terbilang Excel</h1>
+  <p>Ubah angka menjadi kalimat Rupiah untuk kuitansi dan faktur</p>
+  <a class="tombol" href="https://github.com/muhammadibra565/ibra-terbilang-excel/raw/main/Terbilang.xlam">Unduh Add-in</a>
+</header>
+<main>
+  <section>
+    <h2>Contoh Rumus</h2>
+    <table>
+      <tr><th>Rumus</th><th>Hasil</th></tr>
+      <tr><td><code>=TERBILANG(1500)</code></td><td>Seribu lima ratus rupiah</td></tr>
+      <tr><td><code>=TERBILANG(1500,1)</code></td><td>SERIBU LIMA RATUS RUPIAH</td></tr>
+      <tr><td><code>=TERBILANG(1500,2)</code></td><td>Seribu Lima Ratus Rupiah</td></tr>
+    </table>
+    <p>Jika Excel memakai format Indonesia, ganti koma dengan titik koma.</p>
+  </section>
+  <section>
+    <h2>Cara Memasang</h2>
+    <ol>
+      <li>Unduh <code>Terbilang.xlam</code> dan simpan di folder tetap.</li>
+      <li>Klik kanan file, pilih Properties, centang Unblock.</li>
+      <li>Di Excel: File &gt; Options &gt; Add-ins &gt; Go &gt; Browse, pilih file, lalu OK.</li>
+    </ol>
+    <p>Hanya untuk Excel desktop.</p>
+  </section>
+  <p><a href="https://github.com/muhammadibra565/ibra-terbilang-excel">Lihat kode di GitHub</a></p>
+</main>
+</body>
+</html>
