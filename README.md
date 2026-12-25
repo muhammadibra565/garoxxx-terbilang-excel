@@ -19,3 +19,8 @@ Jika Excel memakai format Indonesia, ganti koma dengan titik koma.
 3. Excel: File > Options > Add-ins > Go > Browse > pilih file > OK.
 
 Hanya untuk Excel desktop. Tidak berjalan di Excel HP maupun Excel web.
+
+## Unduh dan Kode Sumber
+- [Unduh add-in (Terbilang.xlam)](https://github.com/muhammadibra565/ibra-terbilang-excel/raw/main/Terbilang.xlam)
+- [Lihat kode VBA (Terbilang.bas)](https://github.com/muhammadibra565/ibra-terbilang-excel/blob/main/Terbilang.bas)
+- [Lihat repositori di GitHub](https://github.com/muhammadibra565/ibra-terbilang-excel)
